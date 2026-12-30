@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Core Brand & Warm Retail Palette */
+  --color-navy: #3b2518;
+  --color-navy-hover: #2a1a10;
+  --color-brand: #7c4a2d;
+  --color-brand-hover: #613820;
+  --color-accent: #9a5b25;
+  --color-accent-hover: #7d471a;
+  --color-accent-soft: #f9efe4;
+  --color-accent-border: #e5ccb0;
+  --color-highlight: #b84b31;
+  --color-highlight-hover: #993c26;
+  --color-highlight-soft: #fdf0ec;
+  --color-highlight-border: #f5cfc5;
+
+  /* Warm Beige Surfaces & Borders */
+  --color-canvas: #faf6f0;
+  --color-surface: #fffdf9;
+  --color-surface-light: #f1e8da;
+  --color-surface-muted: #e9dec9;
+  --color-border: #e2d6c3;
+  --color-border-strong: #cdbba0;
+
+  /* Hero Warm Beige & Brown Palette */
+  --color-hero-beige: #f5efe6;
+  --color-hero-beige-deep: #ebe2d3;
+  --color-hero-border: #dfd3c0;
+  --color-hero-brown: #4a3325;
+  --color-hero-brown-hover: #362419;
+  --color-hero-brown-soft: #6f523e;
+
+  /* Typography */
+  --color-ink: #241912;
+  --color-ink-secondary: #6e5a4b;
+  --color-ink-muted: #9c8a7a;
+
+  /* Semantic Status */
+  --color-success: #16a34a;
+  --color-success-soft: #f0fdf4;
+  --color-success-border: #bbf7d0;
+  --color-warning: #d97706;
+  --color-warning-soft: #fffbeb;
+  --color-warning-border: #fde68a;
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-soft: #fef2f2;
+  --color-danger-border: #fecaca;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
